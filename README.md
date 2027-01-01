@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Application Identification & Control market (spanning Next-Generation Firewalls, Deep Packet Inspection, and Security Service Edge/CASB) is valued at over **$25B–$30B+ annually** and continues to grow rapidly with cloud-native and GenAI adoption. The sector is **moderately fragmented**, featuring a few dominant enterprise platform leaders alongside specialized SASE, CASB, and open-source DPI challengers.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
