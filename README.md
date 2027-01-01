@@ -169,3 +169,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Application-Identification-Control&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Application-Identification-Control&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Application Identification & Control**! If you found this curated list helpful, please **star**, **fork**, and **share** the repository with your network.
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" /></a> — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
