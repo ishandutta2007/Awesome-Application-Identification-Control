@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks App-ID (NGFW & Prisma Access)](https://paloaltonetworks.com)**  
-
-  Industry-pioneering Layer-7 traffic classification engine combining protocol decoding, heuristics, and decryption to accurately identify and control thousands of enterprise, SaaS, and GenAI applications.
-
-
-
-- **[Zscaler Internet Access (ZIA)](https://zscaler.com)**  
-
-  Cloud-native Security Service Edge (SSE) platform providing inline SSL/TLS inspection, granular cloud application control, tenant restrictions, and shadow IT/AI risk scoring.
-
-
-
-- **[Netskope (Next Gen SWG & CASB)](https://netskope.com)**  
-
-  Context-aware SaaS and web security platform decoding cloud application APIs and JSON payloads to enforce granular instance- and activity-level controls (e.g., block upload while allowing view).
-
-
-
-- **[Cato Networks (Cato SASE Cloud)](https://catonetworks.com)**  
-
-  Converged SASE platform integrating global SD-WAN with cloud-native NGFW, Deep Packet Inspection (DPI), CASB application control, and automated threat prevention.
-
-
-
-- **[Fortinet FortiGate (Application Control)](https://fortinet.com)**  
-
-  High-performance Next-Generation Firewall and SASE suite powered by FortiGuard Application Control signatures to identify, throttle, or block thousands of network and cloud applications.
-
-
-
-- **[Cisco Secure Firewall (Application Visibility and Control - AVC)](https://cisco.com)**  
-
-  Enterprise NGFW platform leveraging Snort 3 and OpenAppID to detect evasive Layer-7 applications, enforce granular access policies, and prioritize business-critical traffic.
-
-
-
-- **[Check Point Quantum & Harmony SASE (Application Control)](https://checkpoint.com)**  
-
-  Unified network and cloud security platform utilizing AppWiki intelligence to govern thousands of Web 2.0, SaaS, and generative AI applications with granular user-aware policies.
-
-
-
-- **[Cloudflare Zero Trust (Gateway & CASB)](https://cloudflare.com)**  
-
-  Global cloud Secure Web Gateway and CASB combining HTTP/DNS/network traffic filtering, tenant control, and shadow IT discovery across distributed teams.
-
-
-
-- **[Forcepoint ONE](https://forcepoint.com)**  
-
-  All-in-one cloud SSE platform uniting SWG, CASB, and ZTNA to classify cloud application usage, enforce contextual access policies, and prevent sensitive data exfiltration.
-
-
-
-- **[Barracuda CloudGen Firewall & SASE](https://barracuda.com)**  
-
-  Distributed enterprise firewall and SD-WAN platform providing Layer-7 application profiling, SSL inspection, granular QoS traffic shaping, and cloud-hosted policy management.
+| Platform | Description | Pricing | Free Tier Limit |
+| --- | --- | --- | --- |
+| **[Palo Alto Networks App-ID (NGFW & Prisma Access)](https://paloaltonetworks.com)** | Industry-pioneering Layer-7 traffic classification engine combining protocol decoding, heuristics, and decryption to accurately identify and control thousands of enterprise, SaaS, and GenAI applications. | ~$90/user/yr (Prisma Access) | 30-day free trial (Prisma Access / VM-Series evaluation) |
+| **[Zscaler Internet Access (ZIA)](https://zscaler.com)** | Cloud-native Security Service Edge (SSE) platform providing inline SSL/TLS inspection, granular cloud application control, tenant restrictions, and shadow IT/AI risk scoring. | ~$5/user/mo (Business) | 14-day free trial (full ZIA features, enterprise evaluation) |
+| **[Netskope (Next Gen SWG & CASB)](https://netskope.com)** | Context-aware SaaS and web security platform decoding cloud application APIs and JSON payloads to enforce granular instance- and activity-level controls (e.g., block upload while allowing view). | ~$10/user/mo (CASB/SWG) | 30-day free trial (enterprise evaluation) |
+| **[Cato Networks (Cato SASE Cloud)](https://catonetworks.com)** | Converged SASE platform integrating global SD-WAN with cloud-native NGFW, Deep Packet Inspection (DPI), CASB application control, and automated threat prevention. | ~$10/user/mo (SASE) | 30-day free trial (full SASE PoC) |
+| **[Fortinet FortiGate (Application Control)](https://fortinet.com)** | High-performance Next-Generation Firewall and SASE suite powered by FortiGuard Application Control signatures to identify, throttle, or block thousands of network and cloud applications. | ~$499+ (FortiGate 40F + FortiGuard) | 15-day free trial (FortiGate-VM evaluation) |
+| **[Cisco Secure Firewall (Application Visibility and Control - AVC)](https://cisco.com)** | Enterprise NGFW platform leveraging Snort 3 and OpenAppID to detect evasive Layer-7 applications, enforce granular access policies, and prioritize business-critical traffic. | ~$600+ (Firepower 1010 + license) | 30-day free trial (Threat Defense Virtual evaluation) |
+| **[Check Point Quantum & Harmony SASE (Application Control)](https://checkpoint.com)** | Unified network and cloud security platform utilizing AppWiki intelligence to govern thousands of Web 2.0, SaaS, and generative AI applications with granular user-aware policies. | ~$8/user/mo (Harmony SASE) | 14-day free trial (Harmony SASE / Quantum evaluation) |
+| **[Cloudflare Zero Trust (Gateway & CASB)](https://cloudflare.com)** | Global cloud Secure Web Gateway and CASB combining HTTP/DNS/network traffic filtering, tenant control, and shadow IT discovery across distributed teams. | $7/user/mo (Pay-as-you-go) | Up to 50 users free forever (Gateway, Access, Tunnel) |
+| **[Forcepoint ONE](https://forcepoint.com)** | All-in-one cloud SSE platform uniting SWG, CASB, and ZTNA to classify cloud application usage, enforce contextual access policies, and prevent sensitive data exfiltration. | ~$12/user/mo (SSE) | 30-day free trial (enterprise SSE evaluation) |
+| **[Barracuda CloudGen Firewall & SASE](https://barracuda.com)** | Distributed enterprise firewall and SD-WAN platform providing Layer-7 application profiling, SSL inspection, granular QoS traffic shaping, and cloud-hosted policy management. | ~$650+ (Hardware/VM + license) | 30-day free trial (CloudGen Firewall VM) |
 
 
 
