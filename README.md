@@ -1,18 +1,12 @@
-# Awesome-Application-Identification-Control
+# Awesome Application Identification & Control
 
-## Top Application Identification & Control Ecosystem
+## Top Layer-7 Application Identification, Deep Packet Inspection (DPI) & NGFW App Control Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Layer-7 Application Identification, Deep Packet Inspection (DPI), Next-Gen Firewall (NGFW) App Control & Shadow SaaS/AI Governance*  
-
+**Curated List of Enterprise SaaS/SSE Platforms & Open-Source GitHub Projects**  
+*Focused on Layer-7 Traffic Classification, Deep Packet Inspection (DPI), Next-Generation Firewall (NGFW) App Control, eBPF Socket Enforcement & Shadow SaaS/AI Governance*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Application Identification & Control**. These tools classify network traffic at Layer 7 regardless of port, protocol, or encryption—enabling granular allow/block policies, bandwidth shaping, shadow IT/AI discovery, TLS SNI/QUIC inspection, and application-aware threat prevention across enterprise perimeters and cloud workloads.
+This repository tracks notable **SaaS/SSE platforms** and **open-source projects** for **Application Identification & Control**. These tools classify network traffic at Layer 7 regardless of port, protocol, or encryption—enabling granular allow/block policies, bandwidth shaping, shadow IT/AI discovery, TLS SNI/QUIC inspection, JA4+ fingerprinting, and application-aware threat prevention across enterprise perimeters and cloud-native workloads.
 
 
 
