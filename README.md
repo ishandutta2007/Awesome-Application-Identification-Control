@@ -26,7 +26,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -38,11 +38,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Application Identification & Control market (spanning Next-Generation Firewalls, Deep Packet Inspection, and Security Service Edge/CASB) is valued at over **$25B–$30B+ annually** and continues to grow rapidly with cloud-native and GenAI adoption. The sector is **moderately fragmented**, featuring a few dominant enterprise platform leaders alongside specialized SASE, CASB, and open-source DPI challengers.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ The global Application Identification & Control market (spanning Next-Generation
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Network-wide DNS-level application, service, and SaaS domain blocking across entire networks with zero client agents.
@@ -136,7 +136,7 @@ The global Application Identification & Control market (spanning Next-Generation
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -154,7 +154,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
