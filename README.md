@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Application Identification &amp; Control - Layer-7 DPI, NGFW App Control, and Shadow SaaS Governance" width="100%"/>
+</p>
+
 # Awesome Application Identification & Control
 
 ## Top Layer-7 Application Identification, Deep Packet Inspection (DPI) & NGFW App Control Ecosystem
