@@ -63,117 +63,74 @@ The global Application Identification & Control market (spanning Next-Generation
 
 ## Open-Source GitHub Projects
 
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+  Network-wide DNS-level application, service, and SaaS domain blocking across entire networks with zero client agents.
 
-
-- **[nDPI (ntop Deep Packet Inspection)](https://github.com)**  
-
-  Industry-leading open-source Layer-7 Deep Packet Inspection library capable of identifying 400+ protocols, SaaS platforms, encrypted TLS/QUIC applications, and network risks in real time.
-
-
-
-- **[Cisco OpenAppID (Snort 3)](https://github.com)**  
-
-  Open-source, Lua-extensible application detection framework embedded in Snort 3 enabling security teams to write custom Layer-7 application detectors and inline IPS/firewall rules.
-
-
-
-- **[OPNsense](https://github.com)**  
-
-  Full-featured open-source FreeBSD-based firewall and routing platform supporting Layer-7 application control (via Sensei/Zenarmor plugins, Suricata, and Squid proxy) with a modern web UI.
-
-
-
-- **[pfSense CE](https://github.com)**  
-
-  Widely deployed open-source firewall and router software supporting Layer-7 protocol/application filtering via Suricata, Snort OpenAppID, pfBlockerNG, and transparent proxy inspection.
-
-
-
-- **[Netify Agent (Netifyd)](https://github.com)**  
-
-  Open-source Deep Packet Inspection daemon built on nDPI that classifies network flows into specific applications, protocols, and SaaS categories with JSON telemetry streaming.
-
-
-
-- **[Suricata](https://github.com)**  
-
-  High-performance multi-threaded open-source IDS/IPS and network security engine featuring native application-layer protocol parsers (HTTP/2, TLS, QUIC, SMB, DNS) and inline NFQUEUE blocking.
-
-
-
-- **[Zeek](https://github.com)**  
-
-  Extensible open-source network traffic analyzer transforming wire packets into structured application-layer transaction logs and JA4 TLS fingerprints for behavioral app identification.
-
-
-
-- **[OpenSnitch](https://github.com)**  
-
-  Open-source GNU/Linux application-level firewall inspired by Little Snitch that intercepts outbound socket connections by process binary, user, domain, and IP with interactive rule prompts.
-
-
-
-- **[Portmaster (Safing)](https://github.com)**  
-
-  Privacy-focused open-source application firewall and DNS/network monitor providing per-application connection visibility, tracker blocking, and granular outbound rules.
-
-
-
-- **[Cilium & Tetragon](https://github.com)**  
-
-  eBPF-powered cloud-native networking and security suite enforcing L3–L7 application-aware policies (HTTP, gRPC, Kafka, DNS) and process-level network egress control in Kubernetes.
-
-
-
-- **[ntopng](https://github.com)**  
-
-  High-speed open-source network traffic probe and web dashboard powered by nDPI for real-time Layer-7 application visibility, behavioral anomaly detection, and flow policing.
-
-
-
-- **[IPFire](https://github.com)**  
-
-  Hardened open-source Linux firewall distribution featuring stateful packet inspection, Suricata-based Layer-7 IPS, URL/application filtering, and Quality of Service (QoS) traffic shaping.
-
-
-
-- **[Squid Proxy](https://github.com)**  
-
-  Battle-tested open-source caching and forwarding HTTP/HTTPS web proxy supporting SSL Bump TLS inspection, SNI domain/application ACLs, and bandwidth management.
-
-
-
-- **[mitmproxy](https://github.com)**  
-
+- **[mitmproxy](https://github.com/mitmproxy/mitmproxy)** [![GitHub stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
   Interactive, scriptable open-source TLS-capable intercepting proxy enabling deep inspection, modification, and policy enforcement over HTTP/1, HTTP/2, HTTP/3, and WebSocket application traffic.
 
+- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+  Network-wide DNS server and parental/enterprise service blocker with built-in per-client application and SaaS domain controls.
 
+- **[Sniffnet](https://github.com/GyulyVGC/sniffnet)** [![GitHub stars](https://img.shields.io/github/stars/GyulyVGC/sniffnet?style=social&color=white)](https://github.com/GyulyVGC/sniffnet/stargazers)  
+  Cross-platform open-source visual network monitoring application identifying active protocols, services, and remote hosts in real time.
 
-- **[JA4+ Network Fingerprinting (FoxIO)](https://github.com)**  
+- **[Cilium & Tetragon](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+  eBPF-powered cloud-native networking and security suite enforcing L3–L7 application-aware policies (HTTP, gRPC, Kafka, DNS) and process-level network egress control in Kubernetes.
 
+- **[OpenWrt](https://github.com/openwrt/openwrt)** [![GitHub stars](https://img.shields.io/github/stars/openwrt/openwrt?style=social&color=white)](https://github.com/openwrt/openwrt/stargazers)  
+  Embedded/router Linux firmware supporting `open-app-filter` (OAF) and `netifyd` for lightweight Layer-7 application blocking.
+
+- **[OpenSnitch](https://github.com/evilsocket/opensnitch)** [![GitHub stars](https://img.shields.io/github/stars/evilsocket/opensnitch?style=social&color=white)](https://github.com/evilsocket/opensnitch/stargazers)  
+  Open-source GNU/Linux application-level firewall inspired by Little Snitch that intercepts outbound socket connections by process binary, user, domain, and IP with interactive rule prompts.
+
+- **[LuLu (Objective-See)](https://github.com/objective-see/LuLu)** [![GitHub stars](https://img.shields.io/github/stars/objective-see/LuLu?style=social&color=white)](https://github.com/objective-see/LuLu/stargazers)  
+  Free, open-source macOS application firewall blocking unauthorized outbound network connections per process.
+
+- **[Portmaster (Safing)](https://github.com/safing/portmaster)** [![GitHub stars](https://img.shields.io/github/stars/safing/portmaster?style=social&color=white)](https://github.com/safing/portmaster/stargazers)  
+  Privacy-focused open-source application firewall and DNS/network monitor providing per-application connection visibility, tracker blocking, and granular outbound rules.
+
+- **[Wireshark](https://github.com/wireshark/wireshark)** [![GitHub stars](https://img.shields.io/github/stars/wireshark/wireshark?style=social&color=white)](https://github.com/wireshark/wireshark/stargazers)  
+  World's foremost open-source network protocol analyzer with deep Layer-7 dissectors for inspecting application traffic, TLS handshakes, and custom protocols.
+
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  Cloud-native runtime security engine using eBPF to detect anomalous process-to-network and application-layer behavior across containers and hosts.
+
+- **[Zeek](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers)  
+  Extensible open-source network traffic analyzer transforming wire packets into structured application-layer transaction logs and JA4 TLS fingerprints for behavioral app identification.
+
+- **[ntopng](https://github.com/ntop/ntopng)** [![GitHub stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
+  High-speed open-source network traffic probe and web dashboard powered by nDPI for real-time Layer-7 application visibility, behavioral anomaly detection, and flow policing.
+
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+  High-performance multi-threaded open-source IDS/IPS and network security engine featuring native application-layer protocol parsers (HTTP/2, TLS, QUIC, SMB, DNS) and inline NFQUEUE blocking.
+
+- **[pfSense CE](https://github.com/pfsense/pfsense)** [![GitHub stars](https://img.shields.io/github/stars/pfsense/pfsense?style=social&color=white)](https://github.com/pfsense/pfsense/stargazers)  
+  Widely deployed open-source firewall and router software supporting Layer-7 protocol/application filtering via Suricata, Snort OpenAppID, pfBlockerNG, and transparent proxy inspection.
+
+- **[nDPI (ntop Deep Packet Inspection)](https://github.com/ntop/nDPI)** [![GitHub stars](https://img.shields.io/github/stars/ntop/nDPI?style=social&color=white)](https://github.com/ntop/nDPI/stargazers)  
+  Industry-leading open-source Layer-7 Deep Packet Inspection library capable of identifying 400+ protocols, SaaS platforms, encrypted TLS/QUIC applications, and network risks in real time.
+
+- **[OPNsense](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+  Full-featured open-source FreeBSD-based firewall and routing platform supporting Layer-7 application control (via Sensei/Zenarmor plugins, Suricata, and Squid proxy) with a modern web UI.
+
+- **[OpenAppFilter (OAF)](https://github.com/destan19/OpenAppFilter)** [![GitHub stars](https://img.shields.io/github/stars/destan19/OpenAppFilter?style=social&color=white)](https://github.com/destan19/OpenAppFilter/stargazers)  
+  Kernel-module-based Layer-7 application identification and parental/enterprise app blocking on OpenWrt routers.
+
+- **[JA4+ Network Fingerprinting (FoxIO)](https://github.com/FoxIO-LLC/ja4)** [![GitHub stars](https://img.shields.io/github/stars/FoxIO-LLC/ja4?style=social&color=white)](https://github.com/FoxIO-LLC/ja4/stargazers)  
   Open-source suite of network fingerprinting standards (JA4, JA4S, JA4H, JA4L) for identifying client applications, TLS stacks, and anomalous encrypted traffic without decryption.
 
+- **[Cisco OpenAppID (Snort 3)](https://github.com/snort3/snort3)** [![GitHub stars](https://img.shields.io/github/stars/snort3/snort3?style=social&color=white)](https://github.com/snort3/snort3/stargazers)  
+  Open-source, Lua-extensible application detection framework embedded in Snort 3 enabling security teams to write custom Layer-7 application detectors and inline IPS/firewall rules.
 
+- **[Squid Proxy](https://github.com/squid-cache/squid)** [![GitHub stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
+  Battle-tested open-source caching and forwarding HTTP/HTTPS web proxy supporting SSL Bump TLS inspection, SNI domain/application ACLs, and bandwidth management.
 
-- **[nftables & iptables Layer-7 / GeoIP](https://github.com)**  
+- **[IPFire](https://github.com/ipfire/ipfire-2.x)** [![GitHub stars](https://img.shields.io/github/stars/ipfire/ipfire-2.x?style=social&color=white)](https://github.com/ipfire/ipfire-2.x/stargazers)  
+  Hardened open-source Linux firewall distribution featuring stateful packet inspection, Suricata-based Layer-7 IPS, URL/application filtering, and Quality of Service (QoS) traffic shaping.
 
-  Core Linux kernel packet filtering framework supporting stateful connection tracking, cgroup/process-aware socket matching, and user-space DPI verdict queues (`NFQUEUE`).
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[OpenWrt](https://github.com)** for embedded/router Linux firmware supporting `open-app-filter` (OAF) and `netifyd` for lightweight Layer-7 application blocking.
-
-- **[OpenAppFilter (OAF)](https://github.com)** for kernel-module-based Layer-7 application identification and parental/enterprise app blocking on OpenWrt routers.
-
-- **[LuLu (Objective-See)](https://github.com)** for a free, open-source macOS application firewall blocking unauthorized outbound network connections per process.
-
-- **[GlassWire / Sniffnet](https://github.com)** for cross-platform open-source visual network monitoring identifying active protocols, services, and remote hosts.
-
-- **[Pi-hole & AdGuard Home](https://github.com)** for DNS-level application, service, and SaaS domain blocking across entire networks with zero client agents.
+- **[Netify Agent (Netifyd)](https://github.com/netify-agent/netifyd)** [![GitHub stars](https://img.shields.io/github/stars/netify-agent/netifyd?style=social&color=white)](https://github.com/netify-agent/netifyd/stargazers)  
+  Open-source Deep Packet Inspection daemon built on nDPI that classifies network flows into specific applications, protocols, and SaaS categories with JSON telemetry streaming.
 
 
 
